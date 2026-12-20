@@ -1,20 +1,20 @@
 package ru.netology;
 
-public class Radio {
-    private int currentStation;
-    private int currentVolume;
-    private int stationsCount;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
 
-    public Radio() {
-        stationsCount = 10;
-    }
+@NoArgsConstructor
+public class Radio {
+    @Getter
+    private int currentStation;
+
+    @Getter
+    private int currentVolume;
+
+    private int stationsCount = 10;
 
     public Radio(int stationsCount) {
         this.stationsCount = stationsCount;
-    }
-
-    public int getCurrentStation() {
-        return currentStation;
     }
 
     public void setCurrentStation(int currentStation) {
@@ -25,10 +25,6 @@ public class Radio {
             return;
         }
         this.currentStation = currentStation;
-    }
-
-    public int getCurrentVolume() {
-        return currentVolume;
     }
 
     public void next() {
